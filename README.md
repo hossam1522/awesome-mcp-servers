@@ -255,7 +255,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Tencent CloudBase AI Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit)                                                         | Tencent CloudBase database, auth, and cloud functions                            | TypeScript        |
 | [Termalin](https://termal.in/mcp/)                                                                                                               | Run SSH commands, edit files and query databases on your own servers             | Remote            |
 | [Terraform MCP](https://github.com/hashicorp/terraform-mcp-server)                                                                               | Official HashiCorp Terraform / OpenTofu                                          | Go                |
-| [TestMu Embody](https://github.com/LambdaTest/embody) | Lease real iPhones, Android phones, emulators, Macs and Linux desktops to agents | Remote |
+| [TestMu Embody](https://github.com/LambdaTest/embody)                                                                                            | Lease real iPhones, Android phones, emulators, Macs and Linux desktops to agents | Remote            |
 | [TiHub](https://github.com/ximmit/tihub-mcp)                                                                                                     | Databricks, Snowflake, Redshift, Glue and AWS cost estimates on list prices      | JavaScript        |
 | [Vercel Next DevTools MCP](https://github.com/vercel/next-devtools-mcp)                                                                          | Official Next.js dev tools for coding agents                                     | TypeScript        |
 | [wrangler-local-mcp](https://github.com/xudukongju/wrangler-local-mcp)                                                                           | Read-only MCP server for local Cloudflare Wrangler v3 D1, KV, R2, DO and traces  | TypeScript        |
@@ -866,6 +866,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ----------------- |
 | [2Captcha MCP](https://github.com/2captcha/2captcha-mcp)                                                                                         | Official 2Captcha web scraping, search, browser automation and CAPTCHA solving   | JavaScript        |
 | [agentsvc.io](https://github.com/agentsvc/agentsvc)                                                                                              | Pay-per-call APIs for web scraping, search, PDF processing, OCR and crypto data  | Remote            |
+| [App Release & Churn Radar MCP](https://github.com/tuan10208-prog/app-release-churn-radar-mcp)                                                   | Extract iOS App Store and Google Play reviews with churn regression radar        | Python            |
 | [ATS Career Site Jobs API](https://github.com/tikzyre8-cmyk/ats-jobs-extractor)                                                                  | Extract job postings and salaries from Greenhouse, Lever and Ashby ATS APIs      | Remote            |
 | [Bright Data MCP](https://github.com/brightdata/brightdata-mcp)                                                                                  | Official Bright Data web search, scraping, and browser automation                | JavaScript        |
 | [Browser Tools MCP](https://github.com/AgentDeskAI/browser-tools-mcp)                                                                            | Read browser console logs, network traffic and DOM via a Chrome extension        | TypeScript        |
@@ -898,7 +899,6 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [webfetch.run](https://webfetch.run/docs)                                                                                                        | Fetch JS-rendered pages as markdown, HTML or screenshots                         | Remote            |
 | [webmcp-gate](https://github.com/hon2be/webmcp-gate)                                                                                             | Call tools of a logged-in web app tab from your MCP agent, with in-page approval | TypeScript        |
 | [Xquik MCP](https://github.com/Xquik-dev/x-twitter-scraper)                                                                                      | X/Twitter search, profile tweets, posting, and media tools                       | TypeScript        |
-| [App Release & Churn Radar MCP](https://github.com/tuan10208-prog/app-release-churn-radar-mcp) | Extract iOS App Store and Google Play reviews with churn regression radar | Python |
 
 ### Media & Entertainment
 
